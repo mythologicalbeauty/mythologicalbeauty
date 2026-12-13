@@ -2,9 +2,7 @@
 <br><p align="center"><img width="350" height="350" alt="image" src="https://github.com/user-attachments/assets/c5cc0898-9bc0-42e2-bf74-368fdba2be64" />
 
 
-<br><p align="center">[ata](https://cookies.atabook.org/)
-<br><p align="center">[strawpage](https://wonderfulthings.straw.page/)
-<br><p align="center">[carrd](https://fossils.carrd.co/)
+<br><p align="center">[ata](https://cookies.atabook.org/)<br> <p align="center">[strawpage](https://wonderfulthings.straw.page/) <br><p align="center">[carrd](https://fossils.carrd.co/) <br><p align="center">[pronouns](https://en.pronouns.page/@innocenxt)
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
