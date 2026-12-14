@@ -3,7 +3,7 @@
 
 
 
-<br><p align="center">[ata](https://cookies.atabook.org/)<br> <p align="center">[strawpage](https://wonderfulthings.straw.page/) <br><p align="center">[carrd](https://fossils.carrd.co/) <br><p align="center">[pronouns](https://en.pronouns.page/@innocenxt)
+<br><p align="center">[ata](https://diodas.atabook.org/)<br> <p align="center">[strawpage](https://wonderfulthings.straw.page/) <br><p align="center">[carrd](https://fossils.carrd.co/) <br><p align="center">[pronouns](https://en.pronouns.page/@innocenxt)
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
