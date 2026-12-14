@@ -1,9 +1,9 @@
 <br><p align="center">[![Visitors](https://api.visitorbadge.io/api/visitors?path=mythologicalbeauty&label=bludlings&labelColor=%23c2304b&countColor=%23263759&style=plastic)](https://visitorbadge.io/status?path=mythologicalbeauty)
-<br><p align="center"><img width="350" height="350" alt="image" src="https://github.com/user-attachments/assets/c4a7e64a-e900-4506-9080-0c766d4606ef" />
+<br><p align="center"><img width="350" height="350" alt="image" src="https://github.com/user-attachments/assets/9b34ad97-34ec-4da7-9136-82e01535ef3f" />
 
 
 
-<br><p align="center">[ata](https://diodas.atabook.org/)<br> <p align="center">[strawpage](https://wonderfulthings.straw.page/) <br><p align="center">[carrd](https://mediicine.carrd.co/) <br><p align="center">[pronouns](https://en.pronouns.page/@innocenxt)
+<br><p align="center">[ata](https://pebblez.atabook.org/)<br> <p align="center">[strawpage](https://wonderfulthings.straw.page/) <br><p align="center">[carrd](https://mediicine.carrd.co/) <br><p align="center">[pronouns](https://en.pronouns.page/@innocenxt)
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
