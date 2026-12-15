@@ -14,5 +14,5 @@
 </details>
 <details>
 <summary>  &nbsp;&nbsp;   byi </summary><br>
-i am diagnosed with depression and i have frequent episodes. i might come off as rude but its morely just my sense of humor so please lmk if i cross a boundary
+i am diagnosed with depression and i have frequent depressive episodes, i might come off as rude but its morely just my sense of humor so please lmk if i cross a boundary or make you upset
 
