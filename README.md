@@ -14,5 +14,4 @@
 </details>
 <details>
 <summary>  &nbsp;&nbsp;   byi </summary><br>
-i am diagnosed with depression and i have frequent depressive episodes, i might come off as rude but its morely just my sense of humor so please lmk if i cross a boundary or make you upset
-
+I am DIAGNOSED with depression and I do have frequent episodes so please beware of dat, also I'm kind of a bitch sometimes but I'm never being deadass so lmk if I make you uncomfy ok? ok, don't involve me in ur drama or groom me ;-;
