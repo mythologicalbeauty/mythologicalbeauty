@@ -1,5 +1,6 @@
 <br><p align="center">[![Visitors](https://api.visitorbadge.io/api/visitors?path=mythologicalbeauty&label=bludlings&labelColor=%23c2304b&countColor=%23263759&style=plastic)](https://visitorbadge.io/status?path=mythologicalbeauty)
-<br><p align="center"><img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/bdc0084d-5874-4c83-a735-4257fe4f0a57" />
+<br><p align="center"><img width="350" height="350" alt="image" src="https://github.com/user-attachments/assets/a7085444-2625-4b45-bdc6-bb0a8c154bc7" />
+
 
 
 
