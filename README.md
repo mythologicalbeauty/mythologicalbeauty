@@ -1,5 +1,6 @@
 <br><p align="center">[![Visitors](https://api.visitorbadge.io/api/visitors?path=mythologicalbeauty&label=bludlings&labelColor=%23c2304b&countColor=%23263759&style=plastic)](https://visitorbadge.io/status?path=mythologicalbeauty)
-<br><p align="center"><img width="350" height="350" alt="image" src="https://github.com/user-attachments/assets/a7085444-2625-4b45-bdc6-bb0a8c154bc7" />
+<br><p align="center"><img width="400" height="350" alt="image" src="https://github.com/user-attachments/assets/8eb56861-1aa9-4dfa-8a8e-902cb279a769" />
+
 
 <br><p align="center">[ata](https://pebblez.atabook.org/)<br> <br><p align="center">[pronouns](https://en.pronouns.page/@innocenxt)
 <br><p align="center">
