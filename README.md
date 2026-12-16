@@ -3,7 +3,7 @@
 <br><p align="center"><img width="400" height="350" alt="image" src="https://github.com/user-attachments/assets/8eb56861-1aa9-4dfa-8a8e-902cb279a769" />
 
 
-<br><p align="center">[atabook](https://pebblez.atabook.org/) ｡ [pronouns](https://en.pronouns.page/@innocenxt) ｡ [strawpage](https://pebblee.straw.page/)
+<br><p align="center">[atabook](https://pebblez.atabook.org/) ｡ [pronouns](https://en.pronouns.page/@innocenxt) ｡ [strawpage](https://rindiculous.straw.page/)
 <br><p align="center">
 
 <div align="center"> Rin　/　Pebble
