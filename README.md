@@ -3,10 +3,10 @@
 <br><p align="center"><img width="400" height="350" alt="image" src="https://github.com/user-attachments/assets/8eb56861-1aa9-4dfa-8a8e-902cb279a769" />
 
 
-<br><p align="center">[atabook](https://pebblez.atabook.org/) ｡ [pronouns](https://en.pronouns.page/@pebbel) ｡ [strawpage](https://cutiepebble.straw.page/)
+<br><p align="center">[atabook](https://pebblez.atabook.org/) ｡ [pronouns](https://en.pronouns.page/@prreli) ｡ [strawpage](https://prreli.straw.page/)
 <br><p align="center">
 
-<div align="center"> Pebble
+<div align="center"> Elliot　/　Pebble
 
 <div align="center"><img width="88" height="31" alt="tumblr_pi1ndunVC51xmskxho3_100" src="https://github.com/user-attachments/assets/b3db497b-d90b-456d-9220-bf832f037446" />
 <div align="center">
