@@ -6,7 +6,7 @@
 <br><p align="center">[atabook](https://prreli.atabook.org/) ｡ [pronouns](https://en.pronouns.page/@prreli) ｡ [strawpage](https://prreli.straw.page/)
 <br><p align="center">
 
-<div align="center"> Elliot　/　Pebble
+<div align="center"> elliot　/　pebble
 
 <div align="center"><img width="88" height="31" alt="tumblr_pi1ndunVC51xmskxho3_100" src="https://github.com/user-attachments/assets/b3db497b-d90b-456d-9220-bf832f037446" />
 <div align="center">
@@ -24,9 +24,7 @@ always iwec, I'm diagnosed with major depression and anxiety. I can be a bitch s
 <summary>  &nbsp;&nbsp;   dni </summary><br>
 pedos + zoos + groomers
 <div align="center"> ponytown drama
-<div align="center"> Bea / Daniel
-<div align="center"> anyone associated with the Bea and Elliot drama
+<div align="center"> my past drama
 <div align="center"> pro + dark shippers
 <div align="center"> boundary breakers
 <div align="center"> if you have beef with anyone I'm friends with
-<div align="center"> Rae / mvnchert.t ( dated a 13y.o at 17 )
