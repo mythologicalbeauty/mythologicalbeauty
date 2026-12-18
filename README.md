@@ -6,7 +6,7 @@
 <br><p align="center">[atabook](https://pebblez.atabook.org/) ｡ [pronouns](https://en.pronouns.page/@innocenxt) ｡ [strawpage](https://rindiculous.straw.page/)
 <br><p align="center">
 
-<div align="center"> Rin　/　Pebble
+<div align="center"> Jessie　/　Pebble
 
 <div align="center"><img width="88" height="31" alt="tumblr_pi1ndunVC51xmskxho3_100" src="https://github.com/user-attachments/assets/b3db497b-d90b-456d-9220-bf832f037446" />
 <div align="center">
